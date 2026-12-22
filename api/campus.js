@@ -33,7 +33,7 @@ module.exports=async function(req,res){
  return res.json({url:root+'authorize?'+new URLSearchParams({response_type:'code',client_id,redirect_uri:callback,scope:'mcp:tools',state,code_challenge_method:'S256',code_challenge:createHash('sha256').update(verifier).digest('base64url')})})
  }
  if(b.live&&!s.token)return res.status(401).json({error:'Connect Swiggy first.'});
- const {invoke}=await import('../lib/tools.mjs');
+ const {invoke}=await import('../tools.mjs');
  return res.json(await invoke(b.domain,b.op,b,b.live?s.token:null))
  }catch{return res.status(400).json({error:'Unable to retrieve results. Check your connection or retry in sample mode.'})}
 }
