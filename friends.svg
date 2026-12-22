@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 210">
+<ellipse cx="239" cy="192" rx="166" ry="9" fill="#ffc7a5"/>
+<g stroke="#28201d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M105 102Q68 133 57 80M340 100Q391 132 398 75M178 109Q221 158 257 110M133 132l-12 42m47-43 11 44m107-33-9 34m43-38 15 38" stroke-width="7"/>
+<g fill="white"><path d="M48 89C31 83 31 58 42 69Q38 45 49 50L54 64Q56 42 65 55L62 72Q83 57 71 81L63 90Z M390 81Q366 57 391 66Q380 36 394 45L401 60Q409 30 415 50L413 64Q433 48 418 74L407 83Z"/>
+<ellipse cx="217" cy="129" rx="15" ry="11"/></g>
+<g fill="#ff6222" id="shoe"><path d="M111 168q-29 0-28 20h50l-1-18Z"/><path stroke="white" d="M88 184h41m-24-13 3 5m6-5 3 5"/></g><use href="#shoe" transform="translate(156)"/><use href="#shoe" transform="translate(300) scale(-1 1)"/><use href="#shoe" transform="translate(456) scale(-1 1)"/>
+<g transform="rotate(-13 145 100)"><path fill="#ffda54" d="M87 50L153 151Q158 158 162 149L209 42Q151 16 87 50Z"/><path fill="#f99839" d="M90 60Q67 60 78 40Q135 3 211 31Q229 43 211 57Q153 32 90 60Z"/>
+<g fill="#f75024" stroke-width="3"><circle cx="117" cy="67" r="11"/><circle cx="178" cy="59" r="10"/><circle cx="154" cy="126" r="9"/></g>
+<path d="M141 78v9m25-10v9m-24 10q12 17 23-1" stroke-width="5"/></g>
+<g transform="rotate(9 304 110)"><rect x="245" y="111" width="118" height="38" rx="18" fill="#ffad4a"/><rect x="238" y="99" width="131" height="29" rx="14" fill="#963f21"/><path fill="#ffd945" d="M242 104l46 19 18-14 50 4 9-16H246Z"/><path fill="#88ba51" d="M245 81q-24 32 9 23 17-9 33 0t33 0q13-9 35 0 27 5 7-24Z"/><path fill="#ffad4a" d="M241 90Q235 32 304 32T366 90Z"/><path d="M284 59v8m36-8v8m-28 5q11 15 20 0" stroke-width="5"/><path stroke="#fff3cd" d="M263 64l4-3m26-15 4 1m39 6 4 3m-28-12 3 2"/></g>
+<path stroke="#f65a13" d="M221 19l5 10m16-16-4 14m19-4-10 9M35 132l-10 8m17 1-4 11m385-47 11 4"/>
+<path fill="#ffcc36" stroke-width="3" d="M62 9l4 12 12 4-12 4-4 12-4-12-12-4 12-4ZM406 127l6 16 16 6-16 6-6 16-6-16-16-6 16-6Z"/>
+</g></svg>
